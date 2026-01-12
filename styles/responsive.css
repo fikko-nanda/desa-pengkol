@@ -1,0 +1,506 @@
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Large Desktop (min-width: 1400px) */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+    
+    .hero h2 {
+        font-size: 3.5rem;
+    }
+}
+
+/* Desktop (1025px - 1399px) */
+@media (max-width: 1399px) {
+    .hero h2 {
+        font-size: 2.8rem;
+    }
+    
+    .section-title {
+        font-size: 2.2rem;
+    }
+}
+
+/* Tablet & Small Desktop (769px - 1024px) */
+@media (max-width: 1024px) {
+    .hero {
+        padding: 150px 0 100px;
+        background-attachment: scroll;
+    }
+    
+    .hero h2 {
+        font-size: 2.4rem;
+    }
+    
+    .hero p {
+        font-size: 1.2rem;
+    }
+    
+    .section {
+        padding: 80px 0;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .nav-links {
+        gap: 20px;
+    }
+    
+    .nav-links a {
+        padding: 6px 12px;
+        font-size: 0.95rem;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .profile-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .dukuh-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .umkm-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .map-placeholder {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .legend-items {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .agenda-timeline::before {
+        left: 35px;
+    }
+    
+    .agenda-item {
+        margin-left: 70px;
+    }
+    
+    .agenda-date {
+        left: -95px;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Header & Navigation */
+    .header {
+        padding: 12px 0;
+    }
+    
+    .nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        z-index: 999;
+        border-radius: 0 0 var(--border-radius) var(--border-radius);
+        max-height: 70vh;
+        overflow-y: auto;
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .nav-links li {
+        width: 100%;
+    }
+    
+    .nav-links a {
+        width: 100%;
+        text-align: center;
+        padding: 12px 20px;
+        font-size: 1.1rem;
+    }
+    
+    .mobile-menu-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+    
+    .logo {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    .logo-text h1 {
+        font-size: 1.4rem;
+    }
+    
+    /* Hero Section */
+    .hero {
+        padding: 130px 0 80px;
+        margin-top: 70px;
+    }
+    
+    .hero h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+    
+    .hero p {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+    }
+    
+    .hero-btn {
+        padding: 14px 30px;
+        font-size: 1rem;
+    }
+    
+    /* Sections */
+    .section {
+        padding: 60px 0;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+        padding-bottom: 15px;
+    }
+    
+    .section-title::after {
+        width: 60px;
+        height: 3px;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+        margin-bottom: 40px;
+    }
+    
+    /* Stats */
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .stat-card {
+        padding: 30px 20px;
+    }
+    
+    .stat-number {
+        font-size: 2.2rem;
+    }
+    
+    .stat-icon {
+        font-size: 2.5rem;
+    }
+    
+    /* Dukuh */
+    .dukuh-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .dukuh-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    /* UMKM */
+    .search-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+    
+    .search-container input,
+    .search-container select {
+        width: 100%;
+    }
+    
+    .umkm-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    /* Agenda */
+    .agenda-timeline::before {
+        display: none;
+    }
+    
+    .agenda-item {
+        margin-left: 0;
+        padding: 25px;
+    }
+    
+    .agenda-date {
+        position: static;
+        display: inline-block;
+        margin-bottom: 20px;
+        min-width: 80px;
+        padding: 12px 15px;
+    }
+    
+    .agenda-day {
+        font-size: 1.8rem;
+    }
+    
+    /* Footer */
+    .footer {
+        padding: 60px 0 25px;
+    }
+    
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .social-links {
+        justify-content: center;
+    }
+    
+    /* Profile Items */
+    .profile-item {
+        flex-direction: column;
+        gap: 5px;
+        padding: 12px 0;
+    }
+    
+    .profile-label {
+        min-width: auto;
+        margin-bottom: 5px;
+    }
+    
+    /* Detail Items */
+    .detail-item {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .detail-label {
+        min-width: auto;
+    }
+    
+    /* Contact Container */
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+    .hero h2 {
+        font-size: 1.7rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .hero-btn {
+        padding: 12px 25px;
+        font-size: 0.95rem;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .btn-primary, .btn-secondary {
+        padding: 12px 25px;
+        font-size: 0.95rem;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .stat-card {
+        padding: 25px 15px;
+    }
+    
+    .profile-card, .dukuh-card, .umkm-card, .agenda-item {
+        padding: 20px;
+    }
+    
+    .profile-header, .map-header {
+        padding: 20px;
+    }
+    
+    .umkm-contact {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+    
+    .umkm-button {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .legend-items {
+        grid-template-columns: 1fr;
+    }
+    
+    .gallery-tabs {
+        flex-direction: column;
+    }
+    
+    .tab-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Landscape Mobile */
+@media (max-height: 600px) and (orientation: landscape) {
+    .hero {
+        padding: 100px 0 60px;
+        min-height: auto;
+    }
+    
+    .hero h2 {
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+    
+    .nav-links {
+        max-height: 50vh;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .header, .footer, .hero-btn, .search-container,
+    .umkm-button, .btn-secondary, .contact-form,
+    .mobile-menu-btn, .social-links, .map-visual {
+        display: none !important;
+    }
+    
+    body {
+        background: white !important;
+        color: black !important;
+        font-size: 12pt !important;
+        line-height: 1.4 !important;
+    }
+    
+    .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+    
+    .section {
+        padding: 20px 0 !important;
+        page-break-inside: avoid;
+        break-inside: avoid;
+    }
+    
+    .hero {
+        background: white !important;
+        color: black !important;
+        padding: 20px 0 !important;
+        margin-top: 0 !important;
+    }
+    
+    .hero h2 {
+        color: black !important;
+        text-shadow: none !important;
+        font-size: 18pt !important;
+    }
+    
+    .hero p {
+        color: #666 !important;
+        font-size: 11pt !important;
+    }
+    
+    .dukuh-card, .profile-card, .umkm-card, .agenda-item {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+        break-inside: avoid;
+    }
+    
+    .stat-card, .map-container {
+        box-shadow: none !important;
+        border: 1px solid #ddd !important;
+    }
+    
+    .section-title {
+        font-size: 16pt !important;
+        color: black !important;
+    }
+    
+    .section-title::after {
+        background: black !important;
+    }
+    
+    a {
+        color: black !important;
+        text-decoration: underline !important;
+    }
+    
+    /* Add print URL after links */
+    a[href]::after {
+        content: " (" attr(href) ")";
+        font-size: 9pt;
+        color: #666;
+    }
+    
+    /* Don't show URLs for internal links */
+    a[href^="#"]::after {
+        content: "";
+    }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    :root {
+        --primary-color: #004400;
+        --secondary-color: #006600;
+        --accent-color: #ff9900;
+    }
+    
+    .btn-primary, .btn-secondary {
+        border: 2px solid black;
+    }
+    
+    .nav-links a, .footer-links a {
+        text-decoration: underline;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

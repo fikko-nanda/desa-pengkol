@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta name="description" content="Website Resmi Desa Pengkol - Kecamatan Nglipar, Kabupaten Gunungkidul. Menampilkan informasi 10 dukuh, UMKM, agenda, dan potensi desa.">
+<meta name="keywords" content="Desa Pengkol, Nglipar, Gunungkidul, 10 Dukuh, UMKM, Wisata, Agenda Desa">
+<meta name="author" content="Pemerintah Desa Pengkol">
+<meta property="og:title" content="Website Resmi Desa Pengkol">
+<meta property="og:description" content="Desa Pengkol - Kecamatan Nglipar, Kabupaten Gunungkidul">
+<meta property="og:image" content="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200">
+<meta property="og:url" content="https://desapengkol.desa.id">
+<meta name="twitter:card" content="summary_large_image">
+
+<!-- Font Awesome CDN (jika belum ada) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Preload important resources -->
+<link rel="preload" href="styles/style.css" as="style">
+<link rel="preload" href="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1200" as="image">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌄 Desa Pengkol - Kecamatan Nglipar, Gunungkidul</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo">
+                    <div class="logo-icon">🏞️</div>
+                    <div class="logo-text">
+                        <h1>Desa Pengkol</h1>
+                        <p>Kecamatan Nglipar, Kabupaten Gunungkidul</p>
+                    </div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#beranda"><i class="fas fa-home"></i> Beranda</a></li>
+                    <li><a href="#profil"><i class="fas fa-info-circle"></i> Profil Desa</a></li>
+                    <li><a href="#dukuh"><i class="fas fa-map-marked-alt"></i> 10 Dukuh</a></li>
+                    <li><a href="#umkm"><i class="fas fa-store"></i> UMKM</a></li>
+                    <li><a href="#agenda"><i class="fas fa-calendar-alt"></i> Agenda</a></li>
+                    <li><a href="#kontak"><i class="fas fa-phone-alt"></i> Kontak</a></li>
+                </ul>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="beranda">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Selamat Datang di Desa Pengkol</h2>
+                <p>Desa yang terdiri dari 10 dukuh di Kecamatan Nglipar, Kabupaten Gunungkidul. 
+                   Memiliki keindahan alam khas pegunungan kapur dan masyarakat yang guyub rukun.</p>
+                <a href="#profil" class="hero-btn">Kenali Desa Kami <i class="fas fa-arrow-down"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFIL DESA SECTION -->
+    <section class="section" id="profil">
+        <div class="container">
+            <h2 class="section-title">📋 Profil Desa Pengkol</h2>
+            
+            <!-- Stats Desa -->
+            <div class="stats-grid" id="statsContainer"></div>
+            
+            <!-- Visi Misi -->
+            <div class="profile-grid">
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <h3><i class="fas fa-bullseye"></i> Visi & Misi Desa</h3>
+                    </div>
+                    <div class="profile-content">
+                        <div class="profile-item">
+                            <span class="profile-label">Visi:</span>
+                            <span>"Terwujudnya Desa Pengkol yang Mandiri, Sejahtera, dan Berbudaya Berbasis Kearifan Lokal"</span>
+                        </div>
+                        <div class="profile-item">
+                            <span class="profile-label">Misi:</span>
+                            <span>
+                                1. Pengembangan ekonomi kreatif berbasis potensi lokal<br>
+                                2. Pelestarian budaya dan kearifan lokal<br>
+                                3. Peningkatan kualitas pendidikan dan kesehatan<br>
+                                4. Penguatan infrastruktur desa<br>
+                                5. Pembangunan partisipatif dan berkelanjutan
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <h3><i class="fas fa-user-tie"></i> Kepemimpinan Desa</h3>
+                    </div>
+                    <div class="profile-content" id="kepemimpinanData"></div>
+                </div>
+            </div>
+            
+            <!-- Sejarah Singkat -->
+            <div class="history-card">
+                <h3><i class="fas fa-book-open"></i> Sejarah Singkat Desa Pengkol</h3>
+                <p>Desa Pengkol merupakan salah satu desa di Kecamatan Nglipar yang terdiri dari 10 dukuh. 
+                   Nama "Pengkol" berasal dari kata dalam bahasa Jawa yang berarti "belokan" atau "tikungan", 
+                   menggambarkan kontur tanah yang berbukit-bukit dengan banyak belokan jalan.</p>
+                <p>Desa ini memiliki kekhasan berupa masyarakat agraris dengan sawah tadah hujan dan perkebunan 
+                   yang menjadi sumber penghidupan utama. Letaknya di daerah pegunungan kapur membuat Desa Pengkol 
+                   memiliki panorama alam yang memukau.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10 DUKUH SECTION -->
+    <section class="section" id="dukuh" style="background: #f9f9f9;">
+        <div class="container">
+            <h2 class="section-title">🗺️ 10 Dukuh Desa Pengkol</h2>
+            <p class="section-subtitle">
+                Desa Pengkol terdiri dari 10 dukuh yang tersebar di wilayah perbukitan Gunungkidul
+            </p>
+            
+            <!-- Dukuh Cards -->
+            <div class="dukuh-grid" id="dukuhContainer"></div>
+            
+            <!-- Peta Dukuh -->
+            <div class="map-container">
+                <div class="map-header">
+                    <h3><i class="fas fa-map"></i> Peta Sebaran 10 Dukuh</h3>
+                </div>
+                <div class="map-placeholder">
+                    <div class="map-legend">
+                        <h4>Legenda Dukuh:</h4>
+                        <div class="legend-items" id="legendContainer"></div>
+                    </div>
+                    <div class="map-visual">
+                        <p>📍 Peta Interaktif 10 Dukuh Desa Pengkol</p>
+                        <p style="font-size: 0.9rem; margin-top: 10px;">
+                            Klik nama dukuh untuk melihat detail informasi
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <!-- UMKM SECTION -->
+<section class="section umkm-section" id="umkm">
+    <div class="container">
+        <h2 class="section-title">🛍️ UMKM Desa Pengkol</h2>
+        <p class="section-subtitle">
+            Produk unggulan dan usaha masyarakat Desa Pengkol, Kecamatan Nglipar
+        </p>
+        
+        <!-- Prestasi UMKM -->
+        <div class="prestasi-umkm">
+            <h3><i class="fas fa-trophy"></i> Prestasi UMKM Desa</h3>
+            <div class="prestasi-list" id="prestasiList">
+                <!-- Prestasi akan diisi oleh JavaScript -->
+            </div>
+        </div>
+        
+        <!-- Filter Section -->
+        <div class="filter-container">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="umkmSearch" placeholder="Cari produk, pemilik, atau dukuh...">
+            </div>
+            
+            <div class="filter-options">
+                <select id="categoryFilter" class="filter-select">
+                    <option value="">Semua Kategori</option>
+                    <option value="makanan">🍲 Makanan Olahan</option>
+                    <option value="kerajinan">🎨 Kerajinan Tangan</option>
+                    <option value="pertanian">🌾 Hasil Pertanian</option>
+                    <option value="jasa">🛠️ Jasa</option>
+                </select>
+                
+                <select id="dukuhFilter" class="filter-select">
+                    <option value="">Semua Dukuh</option>
+                    <option value="Pengkol">Dukuh Pengkol</option>
+                    <option value="Pagutan">Dukuh Pagutan</option>
+                    <option value="Ngentak">Dukuh Ngentak</option>
+                    <option value="Sembungan">Dukuh Sembungan</option>
+                    <option value="Girirejo">Dukuh Girirejo</option>
+                    <option value="Kebonagung">Dukuh Kebonagung</option>
+                    <option value="Mangunan">Dukuh Mangunan</option>
+                </select>
+                
+                <button id="resetFilter" class="btn-secondary">
+                    <i class="fas fa-redo"></i> Reset Filter
+                </button>
+            </div>
+        </div>
+        
+        <!-- Counter -->
+        <div class="umkm-counter">
+            Menampilkan <span id="umkmCount">0</span> dari <span id="totalUmkm">0</span> produk UMKM
+        </div>
+        
+        <!-- UMKM Cards Container -->
+        <div class="umkm-grid" id="umkmContainer">
+            <!-- Kartu UMKM akan dimuat di sini oleh JavaScript -->
+        </div>
+        
+        <!-- Empty State -->
+        <div class="empty-state" id="emptyState" style="display: none;">
+            <i class="fas fa-search"></i>
+            <h3>Produk Tidak Ditemukan</h3>
+            <p>Tidak ada produk yang sesuai dengan filter Anda</p>
+            <button id="resetEmpty" class="btn-primary">
+                <i class="fas fa-redo"></i> Tampilkan Semua Produk
+            </button>
+        </div>
+        
+        <!-- Loading State -->
+        <div class="loading-state" id="loadingState">
+            <div class="spinner"></div>
+            <p>Memuat produk UMKM...</p>
+        </div>
+        
+        <!-- CTA Section -->
+        <div class="umkm-cta">
+            <div class="cta-content">
+                <h3><i class="fas fa-store"></i> Ingin UMKM Anda Ditampilkan?</h3>
+                <p>Daftarkan UMKM Anda secara gratis dan dapatkan akses ke pasar yang lebih luas</p>
+                <button id="registerUmkm" class="btn-primary">
+                    <i class="fas fa-user-plus"></i> Daftarkan UMKM Anda
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- AGENDA & KEGIATAN -->
+    <section class="section" id="agenda" style="background: #f9f9f9;">
+        <div class="container">
+            <h2 class="section-title">📅 Agenda Desa</h2>
+            <p class="section-subtitle">
+                Jadwal kegiatan dan event di Desa Pengkol
+            </p>
+            
+            <!-- Agenda Timeline -->
+            <div class="agenda-timeline" id="agendaContainer"></div>
+            
+            <!-- Kalender Desa -->
+            <div class="calendar-container">
+                <h3><i class="fas fa-calendar-day"></i> Kalender Kegiatan Bulan Ini</h3>
+                <div class="calendar" id="calendar"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALERI & WISATA -->
+    <section class="section" id="galeri">
+        <div class="container">
+            <h2 class="section-title">📸 Galeri Desa & Potensi Wisata</h2>
+            <p class="section-subtitle">
+                Keindahan alam dan kegiatan masyarakat Desa Pengkol
+            </p>
+            
+            <div class="gallery-tabs">
+                <button class="tab-btn active" data-tab="alam">Alam & Wisata</button>
+                <button class="tab-btn" data-tab="kegiatan">Kegiatan Desa</button>
+                <button class="tab-btn" data-tab="budaya">Budaya & Seni</button>
+            </div>
+            
+            <div class="gallery-grid" id="galleryContainer"></div>
+            
+            <!-- Potensi Wisata -->
+            <div class="wisata-section">
+                <h3><i class="fas fa-mountain"></i> Potensi Wisata Desa Pengkol</h3>
+                <div class="wisata-grid" id="wisataContainer"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK & LOKASI -->
+    <section class="section" id="kontak" style="background: #f9f9f9;">
+        <div class="container">
+            <h2 class="section-title">📍 Kontak & Lokasi</h2>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3><i class="fas fa-map-marker-alt"></i> Kantor Desa Pengkol</h3>
+                    <p>Jl. Raya Pengkol, Dukuh Pengkol<br>
+                    Desa Pengkol, Kecamatan Nglipar<br>
+                    Kabupaten Gunungkidul, DIY 55852</p>
+                    
+                    <h3><i class="fas fa-phone-alt"></i> Kontak Resmi</h3>
+                    <p><strong>Telepon:</strong> (0274) 123456<br>
+                    <strong>Email:</strong> desapengkol@gunungkidulkab.go.id<br>
+                    <strong>WhatsApp:</strong> 0812-3456-7890</p>
+                    
+                    <h3><i class="fas fa-clock"></i> Jam Pelayanan</h3>
+                    <p>Senin - Kamis: 07.30 - 15.00 WIB<br>
+                    Jumat: 07.30 - 11.00 WIB<br>
+                    Sabtu: 08.00 - 13.00 WIB</p>
+                </div>
+                
+                <div class="contact-form">
+                    <h3><i class="fas fa-envelope"></i> Kirim Pesan / Pengaduan</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" name="nik" placeholder="NIK (Opsional)">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <select name="kategori" required>
+                                <option value="">Pilih Kategori</option>
+                                <option value="pengaduan">Pengaduan</option>
+                                <option value="permohonan">Permohonan</option>
+                                <option value="saran">Saran</option>
+                                <option value="lainnya">Lainnya</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Isi pesan Anda" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i> Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Peta Lokasi -->
+            <div class="map-container">
+                <div class="map-header">
+                    <h3><i class="fas fa-location-dot"></i> Lokasi Desa Pengkol di Gunungkidul</h3>
+                </div>
+                <div class="map-placeholder">
+                    <div class="location-info">
+                        <h4>Koordinat Geografis:</h4>
+                        <p>7°56'00"S - 110°35'00"E</p>
+                        <h4>Jarak ke Kota Terdekat:</h4>
+                        <p>• Wonosari: 15 km<br>
+                           • Yogyakarta: 45 km<br>
+                           • Pantai Baron: 25 km</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Desa Pengkol</h4>
+                    <p>Desa yang terdiri dari 10 dukuh di Kecamatan Nglipar, Kabupaten Gunungkidul, 
+                       Daerah Istimewa Yogyakarta. Mengembangkan potensi lokal menuju desa mandiri.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Layanan Desa</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Surat Pengantar</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Administrasi KTP</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Data Penduduk</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Bantuan Sosial</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Pengaduan Masyarakat</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Mitra Desa</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Pemkab Gunungkidul</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Kecamatan Nglipar</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> BUMDes Pengkol</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Karang Taruna</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> PKK Desa</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2024 <strong>Pemerintah Desa Pengkol</strong>, Kecamatan Nglipar, Kabupaten Gunungkidul.</p>
+                <p>Website resmi desa untuk pelayanan publik dan informasi masyarakat.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+<script src="data/umkm-data.js"></script> <!-- Data harus duluan -->
+<script src="scripts/umkm.js"></script>   <!-- Kemudian logika -->
+<script src="data/desa-data.js"></script>
+<script src="data/agenda-data.js"></script>
+<script src="scripts/animations.js"></script>
+<script src="scripts/main.js"></script>    <!-- Main.js terakhir -->
+    
+</body>
+</html>
